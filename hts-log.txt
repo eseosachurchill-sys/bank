@@ -1,0 +1,51 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 11 Nov 2025 15:58:28 at springprimec.com +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" springprimec.com -O1 "C:\My Web Sites\bankkkks" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+16:00:50	Error: 	"Service Unavailable" (503) at link springprimec.com/en/ (from springprimec.com/)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/Icons.eot (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/Icons.eot? (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/Icons.woff2 (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/Icons.woff (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/Icons.ttf (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/Icons.svg (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/slick.eot (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/slick.eot? (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/slick.woff (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/slick.ttf (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/font/slick.svg (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/img/select-arrow-white.png (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/img/select-arrow.png (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/img/ada-static.svg (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/assets/img/ada-hover.svg (from springprimec.com/assets/css/main.mind6dd.css?v=1605800764323)
+16:01:41	Error: 	"Not Found" (404) at link springprimec.com/personal/“https://www.smartsupp.com” (from springprimec.com/personal/personal-savings.html)
+16:01:41	Warning: 	Retry after error -5 (error:00000001:lib(0):func(0):reason(1)) at link https://code.tidio.co:443/n8mbuqvnaehjzhabulj6kfwn5p4ifmbq.js (from springprimec.com/personal/personal-loans.html)
+16:01:51	Error: 	"Not Found" (404) at link springprimec.com/business-ag/“https://www.smartsupp.com” (from springprimec.com/business-ag/checking.html)
+16:01:55	Error: 	"Not Found" (404) at link springprimec.com/resources/“https://www.smartsupp.com” (from springprimec.com/resources/promotions.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/about/electronic-banking.html (from springprimec.com/about/who-we-are.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/about/promotions.html (from springprimec.com/about/who-we-are.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/about/events.html (from springprimec.com/about/who-we-are.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/about/financial-calculators.html (from springprimec.com/about/who-we-are.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/about/financial-security.html (from springprimec.com/about/who-we-are.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/about/guides.html (from springprimec.com/about/who-we-are.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/about/“https://www.smartsupp.com” (from springprimec.com/about/who-we-are.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/assets/img/horizon-financial-bank-white.svg (from springprimec.com/personal/personal-checking.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/assets/img/horizon-financial-bank.svg (from springprimec.com/terms-of-use.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/electronic-banking.html (from springprimec.com/terms-of-use.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/promotions.html (from springprimec.com/terms-of-use.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/events.html (from springprimec.com/terms-of-use.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/financial-calculators.html (from springprimec.com/terms-of-use.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/financial-security.html (from springprimec.com/terms-of-use.html)
+16:02:28	Error: 	"Not Found" (404) at link springprimec.com/guides.html (from springprimec.com/terms-of-use.html)
+16:02:28	Warning: 	Retry after error -5 (error:00000001:lib(0):func(0):reason(1)) at link https://code.tidio.co:443/pqlhxvhb2oapextpemcjk15taxruzy2y.js (from springprimec.com/terms-of-use.html)
+16:02:28	Warning: 	Retry after error -5 (error:00000001:lib(0):func(0):reason(1)) at link https://code.tidio.co:443/n8mbuqvnaehjzhabulj6kfwn5p4ifmbq.js (from springprimec.com/personal/personal-loans.html)
+16:02:29	Warning: 	Retry after error -5 (error:00000001:lib(0):func(0):reason(1)) at link https://code.tidio.co:443/pqlhxvhb2oapextpemcjk15taxruzy2y.js (from springprimec.com/terms-of-use.html)
+16:02:29	Error: 	"error:00000001:lib(0):func(0):reason(1)" (-5) after 2 retries at link https://code.tidio.co:443/n8mbuqvnaehjzhabulj6kfwn5p4ifmbq.js (from springprimec.com/personal/personal-loans.html)
+16:02:30	Error: 	"error:00000001:lib(0):func(0):reason(1)" (-5) after 2 retries at link https://code.tidio.co:443/pqlhxvhb2oapextpemcjk15taxruzy2y.js (from springprimec.com/terms-of-use.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 4 minutes 2 seconds : 233 links scanned, 192 files written (9821545 bytes overall) [5603167 bytes received at 23153 bytes/sec], 5738571 bytes transferred using HTTP compression in 157 files, ratio 24%, 5.3 requests per connection
+(36 errors, 4 warnings, 0 messages)
